@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Crust Bakery | Inventory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <span class="logo">🥐</span>
+                <span>
+                    <strong>Golden Crust</strong>
+                    <small>BAKERY & BUSINESS</small>
+                </span>
+            </a>
+
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a class="active" href="inventory.html">Inventory & Sales</a></li>
+                    <li><a href="guide.html">How-To Guide</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <p class="eyebrow">PAGE 2 • SAMPLE BUSINESS RECORDS</p>
+                <h1>Inventory <span>& Sales</span></h1>
+                <p>
+                    Monitor bakery products, available stocks, quantities sold,
+                    and total sales.
+                </p>
+            </div>
+        </section>
+
+        <section class="section container">
+            <div class="notice">
+                <strong>Important:</strong> All products, quantities, and sales
+                shown below are fictional examples for this school project.
+            </div>
+
+            <div class="section-heading left-heading">
+                <p class="eyebrow">SAMPLE INVENTORY TABLE</p>
+                <h2>Daily Product Monitoring</h2>
+                <p>
+                    This table shows the starting stock, quantity sold,
+                    remaining stock, and sales of each product.
+                </p>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <caption>Fictional Sample Inventory</caption>
+
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Starting Stock</th>
+                            <th>Sold</th>
+                            <th>Remaining</th>
+                            <th>Price (₱)</th>
+                            <th>Sales (₱)</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Pandesal</td>
+                            <td>120</td>
+                            <td>85</td>
+                            <td>35</td>
+                            <td>3.00</td>
+                            <td>255.00</td>
+                        </tr>
+
+                        <tr>
+                            <td>Spanish Bread</td>
+                            <td>60</td>
+                            <td>42</td>
+                            <td>18</td>
+                            <td>8.00</td>
+                            <td>336.00</td>
+                        </tr>
+
+                        <tr>
+                            <td>Cheese Bread</td>
+                            <td>50</td>
+                            <td>31</td>
+                            <td>19</td>
+                            <td>10.00</td>
+                            <td>310.00</td>
+                        </tr>
+
+                        <tr>
+                            <td>Croissant</td>
+                            <td>30</td>
+                            <td>18</td>
+                            <td>12</td>
+                            <td>25.00</td>
+                            <td>450.00</td>
+                        </tr>
+
+                        <tr>
+                            <td>Ensaymada</td>
+                            <td>40</td>
+                            <td>27</td>
+                            <td>13</td>
+                            <td>18.00</td>
+                            <td>486.00</td>
+                        </tr>
+                    </tbody>
+
+                    <tfoot>
+                        <tr>
+                            <td colspan="5">Total Sales</td>
+                            <td>₱1,837.00</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <p class="small-note">
+                Remaining Stock = Starting Stock − Sold.
+                Sales = Sold × Price.
+            </p>
+        </section>
+
+        <section class="section soft-section">
+            <div class="container">
+                <div class="section-heading left-heading">
+                    <p class="eyebrow">SAMPLE RESULTS</p>
+                    <h2>Inventory Summary</h2>
+                </div>
+
+                <div class="stats-grid">
+                    <article class="stat-card">
+                        <span>Sample Products</span>
+                        <strong>5</strong>
+                        <small>Products listed</small>
+                    </article>
+
+                    <article class="stat-card">
+                        <span>Units Sold</span>
+                        <strong>203</strong>
+                        <small>Total quantity sold</small>
+                    </article>
+
+                    <article class="stat-card">
+                        <span>Remaining Units</span>
+                        <strong>97</strong>
+                        <small>Available sample stock</small>
+                    </article>
+
+                    <article class="stat-card">
+                        <span>Sample Sales</span>
+                        <strong>₱1,837</strong>
+                        <small>Before expenses</small>
+                    </article>
+                </div>
+
+                <div class="two-column info-columns">
+                    <article class="info-panel">
+                        <h3>Why Monitor Inventory?</h3>
+                        <p>
+                            Monitoring inventory helps the bakery know which
+                            products are available and which products need
+                            to be prepared again.
+                        </p>
+                    </article>
+
+                    <article class="info-panel">
+                        <h3>Why Record Sales?</h3>
+                        <p>
+                            Sales records help the owner understand which
+                            products sell and estimate the business revenue.
+                            Sales are not the same as profit.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container">
+            <div class="section-heading left-heading">
+                <p class="eyebrow">GOOGLE SHEETS FORMULAS</p>
+                <h2>Basic Spreadsheet Formulas</h2>
+                <p>
+                    These formulas can automatically calculate the remaining
+                    stock and product sales in Google Sheets.
+                </p>
+            </div>
+
+            <div class="formula-grid">
+                <article class="formula-card">
+                    <h3>Remaining Stock</h3>
+                    <code>=B2-C2</code>
+                    <p>Subtract sold products from starting stock.</p>
+                </article>
+
+                <article class="formula-card">
+                    <h3>Product Sales</h3>
+                    <code>=C2*E2</code>
+                    <p>Multiply quantity sold by the product price.</p>
+                </article>
+
+                <article class="formula-card">
+                    <h3>Total Sales</h3>
+                    <code>=SUM(F2:F6)</code>
+                    <p>Add all product sales together.</p>
+                </article>
+            </div>
+
+            <a href="guide.html" class="button">Learn the Workflow</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <h3>🥐 Golden Crust Bakery</h3>
+                <p>Fictional examples for educational use.</p>
+            </div>
+
+            <div>
+                <h3>Explore</h3>
+                <a href="index.html">Home</a>
+                <a href="guide.html">How-To Guide</a>
+            </div>
+
+            <div>
+                <h3>Project Details</h3>
+                <p>IT 111 – Introduction to Computing</p>
+                <p>Topic #17 – Google Sheets</p>
+                <p>Members: [Member 1], [Member 2], [Member 3]</p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            © 2026 Golden Crust Bakery Student Project.
+        </div>
+    </footer>
+
+</body>
+</html>
